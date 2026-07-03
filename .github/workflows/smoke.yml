@@ -1,0 +1,14 @@
+name: Smoke Test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  powershell-gui-loads:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Load NetTest script
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File .\NetTest.ps1 -SmokeTest
