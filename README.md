@@ -71,6 +71,3 @@ LICENSE                     MIT license
 app.py, nettest_core.py     Older Python prototype kept for reference
 ```
 
-## GitHub Upload
-
-This folder is ready to be used as a Git repository. See the instructions below if you want to publish it.
